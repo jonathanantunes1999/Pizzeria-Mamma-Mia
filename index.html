@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pizzeria Mamma Mia · Pizza de forno a lenha em Santa Cruz</title>
-<meta name="description" content="Pizza de forno a lenha a dois passos da praia de Santa Cruz. Vê a carta, liga e pede para levar. Fechado à segunda.">
-<meta name="theme-color" content="#1B1030">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4c4 10 16 16 16 32a16 16 0 0 1-32 0c0-8 4-12 8-16 0 6 3 8 5 8-3-9 0-18 3-24z' fill='%23E8603A'/%3E%3C/svg%3E">
+<meta name="description" content="Pizza de forno a lenha a dois passos da praia de Santa Cruz. Pede pelo número: vê a carta, liga e leva para a praia. Fechado à segunda.">
+<meta name="theme-color" content="#FBF4E6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230E5F3C'/%3E%3Cpath d='M32 10c4 9 14 14 14 28a14 14 0 0 1-28 0c0-7 3-11 7-14 0 5 3 7 5 7-3-8 0-15 2-21z' fill='%23E3A94B'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Karla:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,800;0,900;1,600;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,600;1,9..144,800&family=Montserrat:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -36,21 +36,23 @@
     <symbol id="i-card" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 10h18M7 15h3"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="basil" viewBox="0 0 60 60"><path d="M30 4c18 6 24 26 0 52C6 30 12 10 30 4z" fill="#2F7A3A"/><path d="M30 10v44M30 22l-9-6M30 32l10-7M30 42l-9-6" stroke="#1F5A28" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="tomato" viewBox="0 0 60 60"><circle cx="30" cy="34" r="22" fill="#D1361F"/><path d="M30 12l4 8 8-3-4 8 9 3-9 4-8-1-8 1-9-4 9-3-4-8 8 3z" fill="#2F7A3A"/><ellipse cx="22" cy="28" rx="5" ry="3" fill="#fff" opacity=".35"/></symbol>
+    <symbol id="chili" viewBox="0 0 60 60"><path d="M12 14c14-4 36 6 40 30-14-8-30-8-40-30z" fill="#C81E1E"/><path d="M12 14c-3-5-1-9 3-10" stroke="#2F7A3A" stroke-width="4" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="olive" viewBox="0 0 60 60"><ellipse cx="30" cy="30" rx="14" ry="18" fill="#2A2418"/><circle cx="30" cy="30" r="5" fill="#B5472E"/><ellipse cx="24" cy="22" rx="3" ry="5" fill="#fff" opacity=".2"/></symbol>
   </defs>
 </svg>
 
-<div class="grain" aria-hidden="true"></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <a class="skip" href="#carta">Saltar para a carta</a>
 <div class="mock-banner" role="note">Mockup de proposta · carta real (sem preços) · ilustrações a substituir por fotos reais</div>
 
 <header class="top" id="top">
   <a class="brand" href="#top" aria-label="Pizzeria Mamma Mia, início">
-    <svg class="brand-flame" aria-hidden="true"><use href="#flame"/></svg>
-    <span>Mamma Mia</span>
+    <span class="brand-small">Pizzeria</span><span class="brand-script">Mamma Mia</span>
   </a>
   <nav class="nav" aria-label="Principal">
-    <a href="#forno">O forno</a>
+    <a href="#numero">Como pedir</a>
     <a href="#carta">Carta</a>
     <a href="#praia">Horário e mapa</a>
   </nav>
@@ -58,94 +60,81 @@
 </header>
 
 <main>
-<!-- HERO: o pôr do sol é uma pizza -->
 <section class="hero" aria-labelledby="h1">
-  <svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#150C2A"/><stop offset=".38" stop-color="#4A1D54"/>
-        <stop offset=".62" stop-color="#B2386A"/><stop offset=".8" stop-color="#F0703C"/><stop offset="1" stop-color="#FDB35C"/>
-      </linearGradient>
-      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#7C2F5E"/><stop offset=".25" stop-color="#2B2858"/><stop offset="1" stop-color="#0B0F26"/>
-      </linearGradient>
-      <radialGradient id="halo" cx=".5" cy=".5" r=".5">
-        <stop offset="0" stop-color="#FFD58A" stop-opacity=".85"/><stop offset=".45" stop-color="#FF8A3C" stop-opacity=".35"/><stop offset="1" stop-color="#FF8A3C" stop-opacity="0"/>
-      </radialGradient>
-      <clipPath id="aboveSea"><rect x="0" y="0" width="1440" height="692"/></clipPath>
-    </defs>
-    <rect width="1440" height="900" fill="url(#sky)"/>
-    <g fill="#fff" opacity=".8" class="stars">
-      <circle cx="140" cy="90" r="1.6"/><circle cx="330" cy="150" r="1.2"/><circle cx="520" cy="60" r="1.8"/><circle cx="760" cy="120" r="1.2"/>
-      <circle cx="980" cy="70" r="1.6"/><circle cx="1180" cy="140" r="1.3"/><circle cx="1330" cy="80" r="1.8"/><circle cx="640" cy="210" r="1"/><circle cx="1090" cy="230" r="1.1"/>
-    </g>
-    <g class="sun-g" id="sunG"><g class="sun-pos">
-      <circle cx="1010" cy="650" r="420" fill="url(#halo)"/>
-      <g clip-path="url(#aboveSea)">
-        <use class="sun-pizza" href="#pizza" x="840" y="480" width="340" height="340"/>
-      </g>
-    </g></g>
-    <rect y="692" width="1440" height="208" fill="url(#sea)"/>
-    <g class="glint sun-pos" fill="#FFC77A">
-      <rect x="930" y="700" width="160" height="4" rx="2"/><rect x="900" y="716" width="220" height="4" rx="2"/>
-      <rect x="950" y="734" width="120" height="4" rx="2"/><rect x="880" y="752" width="260" height="5" rx="2.5"/>
-      <rect x="930" y="774" width="160" height="5" rx="2.5"/><rect x="860" y="798" width="300" height="6" rx="3"/>
-    </g>
-    <g class="waves">
-      <path class="wv w1" d="M0 740q90-26 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0V900H0z" fill="#1A1A48" opacity=".55"/>
-      <path class="wv w2" d="M0 790q90-26 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0V900H0z" fill="#10153A" opacity=".8"/>
-      <path class="wv w3" d="M0 840q90-24 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0 180 0V900H0z" fill="#0B0F26"/>
-    </g>
-    <path d="M0 700c60-30 120-70 190-72 40 2 60 26 110 40 50 12 70 20 120 24v8H0z" fill="#12091F" opacity=".92"/>
-    <path d="M0 900V760c120-10 260 8 380 40 90 24 180 60 260 100z" fill="#0A0612"/>
-  </svg>
-  <div class="embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="status" id="status" role="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="status-text">Pizzaria em Santa Cruz</span></p>
+      <p class="script">Pede pelo número</p>
+      <h1 id="h1">Pizza de <em>forno a lenha,</em> à beira-mar.</h1>
+      <p class="lead">Trinta pizzas, massas, carnes e peixe a dois passos da praia de Santa Cruz. Escolhe o número, liga, e leva o jantar para o areal.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:+351261937695"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Ligar e pedir</a>
+        <a class="btn btn-outline" href="#carta"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>Ver a carta</a>
+      </div>
+    </div>
 
-  <div class="wrap hero-copy">
-    <p class="status" id="status" role="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="status-text">Pizzaria em Santa Cruz</span></p>
-    <p class="script">Santa Cruz · forno a lenha</p>
-    <h1 id="h1">O pôr do sol <em>sabe a pizza.</em></h1>
-    <p class="lead">Massa fina, borda queimadinha e o cheiro a lenha a chegar à rua. Vem da praia como estás, ou pede para levar e janta no areal.</p>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="tel:+351261937695"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Ligar e pedir</a>
-      <a class="btn btn-ghost" href="#carta"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>Ver a carta</a>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="oven" viewBox="0 0 520 620">
+        <defs>
+          <pattern id="brick" width="52" height="26" patternUnits="userSpaceOnUse">
+            <rect width="52" height="26" fill="#A24A34"/>
+            <path d="M0 0H52M0 13H52M26 0V13M0 13V26M52 13V26" stroke="#74301F" stroke-width="2.2" fill="none"/>
+          </pattern>
+          <radialGradient id="fire" cx=".5" cy="1" r=".85">
+            <stop offset="0" stop-color="#FFC25C"/><stop offset=".35" stop-color="#EE6A2E"/><stop offset=".75" stop-color="#8A2514" stop-opacity=".7"/><stop offset="1" stop-color="#1B0A06" stop-opacity="0"/>
+          </radialGradient>
+          <clipPath id="mouth"><path d="M92 620V282C92 182 172 104 260 104S428 182 428 282V620z"/></clipPath>
+        </defs>
+        <path d="M24 620V272C24 128 138 24 260 24S496 128 496 272V620z" fill="url(#brick)"/>
+        <path d="M24 620V272C24 128 138 24 260 24S496 128 496 272V620z" fill="none" stroke="#5A2216" stroke-width="5"/>
+        <path d="M92 620V282C92 182 172 104 260 104S428 182 428 282V620z" fill="#1B0A06"/>
+        <g clip-path="url(#mouth)">
+          <rect x="80" y="100" width="360" height="520" fill="url(#fire)" class="glow"/>
+          <use class="fl fl1" href="#flame" x="100" y="380" width="90" height="116" style="color:#FDB35C"/>
+          <use class="fl fl2" href="#flame" x="330" y="360" width="100" height="130" style="color:#F0703C"/>
+          <use class="fl fl3" href="#flame" x="214" y="300" width="92" height="120" style="color:#FFD27A"/>
+          <rect x="80" y="545" width="360" height="80" fill="#2B130C"/>
+          <path d="M80 545H440" stroke="#5A2A1B" stroke-width="4"/>
+        </g>
+        <use class="hero-pizza" href="#pizza" x="104" y="262" width="312" height="312"/>
+      </svg>
+      <svg class="sticker" viewBox="0 0 160 160">
+        <defs><path id="circ" d="M80,80 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs>
+        <circle cx="80" cy="80" r="78" fill="#7A1F2E"/><circle cx="80" cy="80" r="70" fill="none" stroke="#E3A94B" stroke-width="1.5" stroke-dasharray="2 5"/>
+        <g class="st-ring"><text fill="#fff" font-size="14.5" font-weight="700" font-family="Montserrat,sans-serif"><textPath href="#circ" textLength="368" lengthAdjust="spacing">FORNO A LENHA · SANTA CRUZ · PEDE PELO Nº ·</textPath></text></g>
+        <use href="#flame" x="62" y="52" width="36" height="46" style="color:#E3A94B"/>
+      </svg>
+      <svg class="float fa"><use href="#basil"/></svg>
+      <svg class="float fb"><use href="#tomato"/></svg>
+      <svg class="float fc"><use href="#chili"/></svg>
+      <svg class="float fd"><use href="#olive"/></svg>
     </div>
   </div>
-  <a class="scroll-hint" href="#forno" aria-label="Ver mais"><span></span></a>
+  <div class="gingham" aria-hidden="true"></div>
 </section>
 
-<!-- Marquee -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Forno a lenha</span><svg><use href="#flame"/></svg><span>Pizzas</span><svg><use href="#flame"/></svg><span>Massas</span><svg><use href="#flame"/></svg><span>Carnes e peixe</span><svg><use href="#flame"/></svg><span>Junto à praia</span><svg><use href="#flame"/></svg><span>Takeaway</span><svg><use href="#flame"/></svg>
-    <span>Forno a lenha</span><svg><use href="#flame"/></svg><span>Pizzas</span><svg><use href="#flame"/></svg><span>Massas</span><svg><use href="#flame"/></svg><span>Carnes e peixe</span><svg><use href="#flame"/></svg><span>Junto à praia</span><svg><use href="#flame"/></svg><span>Takeaway</span><svg><use href="#flame"/></svg>
+<!-- Pede pelo número -->
+<section class="numero" id="numero" aria-labelledby="h-num">
+  <div class="wrap num-grid">
+    <div class="reveal">
+      <p class="eyebrow light">Como pedir</p>
+      <h2 id="h-num">Aqui pede-se <em>pelo número.</em></h2>
+      <ol class="how">
+        <li><span class="big">1</span><div><h3>Escolhe o número</h3><p>Cada prato da carta tem o seu. Pizza 22, massa 31, bacalhau 50.</p></div></li>
+        <li><span class="big">2</span><div><h3>Liga ou passa cá</h3><p>Fazemos o pedido no forno a lenha. Sem esperas de aplicações.</p></div></li>
+        <li><span class="big">3</span><div><h3>Leva para a praia</h3><p>Caixa na mão e pés na areia. Embalagem a 0,50 €.</p></div></li>
+      </ol>
+    </div>
+    <div class="ticket-wrap reveal" aria-hidden="true">
+      <div class="ticket">
+        <p class="t-top">Pizzeria Mamma Mia · Senha</p>
+        <p class="t-num"><small>Nº</small>22</p>
+        <p class="t-name">Pizza Mamma Mia</p>
+        <p class="t-desc">Tomate, queijo, fiambre, atum, pimentos, alcachofras, alcaparras, anchovas e alho.</p>
+        <p class="t-sizes">Mini · Maxi · Familiar</p>
+      </div>
+    </div>
   </div>
-</div>
-
-<!-- Do forno ao areal -->
-<section class="forno wrap" id="forno" aria-labelledby="h-forno">
-  <div class="head reveal">
-    <p class="eyebrow">O forno</p>
-    <h2 id="h-forno">Lenha a sério. <em>É isso que se prova.</em></h2>
-    <p class="muted">Texto de exemplo: aqui entra a história real da casa, quem faz as pizzas e desde quando.</p>
-  </div>
-  <ol class="steps">
-    <li class="step reveal">
-      <span class="num" aria-hidden="true">01</span>
-      <svg class="step-art" viewBox="0 0 120 90" aria-hidden="true"><ellipse cx="60" cy="58" rx="46" ry="20" fill="#E9C98C"/><ellipse cx="60" cy="50" rx="46" ry="20" fill="#F6DFAE"/><ellipse cx="46" cy="46" rx="18" ry="6" fill="#fff" opacity=".35"/><circle cx="26" cy="22" r="3" fill="#C98A3E"/><circle cx="96" cy="20" r="2.4" fill="#C98A3E"/></svg>
-      <h3>A massa</h3><p>Aberta fina, com tempo de descanso. Leve por dentro, crocante por fora.</p>
-    </li>
-    <li class="step step-hot reveal">
-      <span class="num" aria-hidden="true">02</span>
-      <svg class="step-art" viewBox="0 0 120 90" aria-hidden="true"><use href="#flame" x="36" y="2" width="48" height="60" style="color:#FDB35C"/><use href="#flame" x="14" y="26" width="32" height="40" style="color:#F0703C"/><use href="#flame" x="76" y="30" width="30" height="38" style="color:#E8603A"/><rect x="14" y="70" width="92" height="10" rx="5" fill="#6E3F14"/><rect x="26" y="62" width="68" height="10" rx="5" fill="#8A5420"/></svg>
-      <h3>A lenha</h3><p>Chama viva, calor a sério. Em poucos minutos a borda ganha ponto.</p>
-    </li>
-    <li class="step reveal">
-      <span class="num" aria-hidden="true">03</span>
-      <svg class="step-art" viewBox="0 0 120 90" aria-hidden="true"><circle cx="86" cy="26" r="14" fill="#FDB35C"/><path d="M0 52q15-12 30 0t30 0 30 0 30 0v38H0z" fill="#0E6B73"/><path d="M0 66q15-12 30 0t30 0 30 0 30 0v24H0z" fill="#0B4F57"/></svg>
-      <h3>O mar</h3><p>A dois passos. Come cá, ou leva a caixa para a areia e vê o sol a pôr-se.</p>
-    </li>
-  </ol>
 </section>
 
 <!-- Carta interativa -->
@@ -247,11 +236,10 @@
   </div>
 </section>
 </main>
-
 <footer class="foot">
   <div class="wrap foot-grid">
     <div>
-      <p class="foot-brand"><svg class="brand-flame" aria-hidden="true"><use href="#flame"/></svg>Pizzeria Mamma Mia</p>
+      <p class="foot-brand"><span>Pizzeria</span><span>Mamma Mia</span></p>
       <p class="small">Rua José Veríssimo, JMCL · 2560-409 Santa Cruz<br>Fechado à segunda-feira.</p>
     </div>
     <div class="foot-links">
